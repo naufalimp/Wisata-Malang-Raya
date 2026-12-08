@@ -78,7 +78,7 @@ Huffman Coding adalah teknik kompresi tanpa kehilangan data. Karakter yang serin
 | 5 | Bandingkan ukuran | Bit asli (8 bit per karakter) dibanding bit hasil Huffman |
 | 6 | Decoding | Telusuri pohon sesuai bit, tiap sampai daun tulis karakternya, lalu kembali ke akar |
 
-Kode Huffman bersifat **bebas awalan (prefix-free)**: karena semua karakter berada di daun, tidak ada kode yang menjadi awal kode lain, sehingga decoding tidak ambigu.
+Kode Huffman bersifat **bebas awalan (prefix-free)**: karena semua karakter berada di daun, tidak ada kode yang menjadi awal kode lain, sehingga decoding tidak ambigu
 
 ### 2.3 Contoh kecil: teks `aabbbc`
 
