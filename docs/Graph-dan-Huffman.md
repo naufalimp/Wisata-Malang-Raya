@@ -121,9 +121,6 @@ Karakter paling sering adalah spasi (48 kali) dengan kode terpendek `110` (3 bit
 | 7 | Huffman, teks sendiri | Menu 7, pilihan 2, teks `aabbbc` | Sama seperti di atas | Encoding `111100010`, 48 bit menjadi 9 bit |
 | 8 | Input salah | Menu 6, kode `W99` | Validasi kode | Pesan "Kode tidak ditemukan", diminta mengulang |
 
-### Screenshot
-
-> Tempel screenshot hasil pengujian nomor 1 sampai 8 di sini.
 
 ---
 
